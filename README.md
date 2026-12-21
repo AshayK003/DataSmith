@@ -394,6 +394,12 @@ Ordered by importance: correctness → edge cases → test coverage → readabil
 
 ---
 
+## Related resources
+
+- **[Indian Test Data Fixtures](https://github.com/AshayK003/indian-test-data-fixtures)** — checksum-valid synthetic PAN, GSTIN, IFSC, Aadhaar-format and other Indian identifiers (generators, validators & test vectors) when your schemas need format-valid Indian fixtures.
+
+---
+
 ## License
 
 **AGPL v3** — free to use, share, and modify. Cannot be used in closed-source commercial products. See [LICENSE](LICENSE).
